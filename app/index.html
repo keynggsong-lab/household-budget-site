@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Maple is the Rivera family's household budget: one month at a glance, every dollar tracked, budgets, bills, savings goals and reports — all in your browser, nothing leaves your device.">
+<title>Maple · Household Budget — The Rivera Family</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#/" aria-label="Maple home">
+      <span class="brand-mark" aria-hidden="true">M</span>
+      <span class="brand-text"><strong>Maple</strong><span>Household Budget</span></span>
+    </a>
+    <div class="household">
+      <span class="household-name">The Rivera family</span>
+      <span class="household-sub">14 Maple Street · 4 people · payday 1st &amp; 15th</span>
+    </div>
+    <div class="month-switch" role="group" aria-label="Choose month">
+      <button id="month-prev" type="button" aria-label="Previous month">‹</button>
+      <button id="month-now" type="button"><span id="month-label">November 2026</span><small>this month</small></button>
+      <button id="month-next" type="button" aria-label="Next month">›</button>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <div class="wrap nav-in">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </div>
+  </nav>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p><strong>Maple keeps your money at home.</strong> Every transaction, budget and goal lives in this browser's local storage — no account, no sync, nothing leaves your device. Export a backup from Settings any time.</p>
+    <p class="foot-note">Demo household: the Rivera family of Maple Street. Figures are the family's real November books, ready to edit, delete or replace with your own.</p>
+  </div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
